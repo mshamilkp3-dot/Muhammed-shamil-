@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammed Shamil | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:3rem;
+    color:#22c55e;
+}
+
+.hero p{
+    margin-top:10px;
+    font-size:1.1rem;
+    opacity:0.9;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    padding:25px;
+    border-radius:15px;
+    margin:20px 0;
+}
+
+h2{
+    color:#22c55e;
+    margin-bottom:15px;
+}
+
+.skills{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.skill{
+    background:#22c55e;
+    color:black;
+    padding:8px 15px;
+    border-radius:20px;
+    font-weight:bold;
+}
+
+.btn{
+    background:#22c55e;
+    color:black;
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    font-weight:bold;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+.counter{
+    font-size:2rem;
+    color:#22c55e;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    opacity:0.7;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <section class="hero">
+        <h1>Muhammed Shamil</h1>
+        <p>EEE Student • Polytechnic College Tirur • Football Lover ⚽</p>
+        <button class="btn" onclick="showMessage()">Say Hi</button>
+    </section>
+
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            Hi! I'm Muhammed Shamil from Thirunavaya, Kerala.
+            I completed my 10th standard at Cherulal Higher Secondary School
+            and I'm currently studying Electrical & Electronics Engineering (EEE)
+            at Polytechnic College, Tirur.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Skills & Interests</h2>
+        <div class="skills">
+            <span class="skill">EEE</span>
+            <span class="skill">Electrical Basics</span>
+            <span class="skill">Football</span>
+            <span class="skill">Fitness</span>
+            <span class="skill">Learning Technology</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Age Counter</h2>
+        <p>Years Completed</p>
+        <div class="counter" id="age">0</div>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Muhammed Shamil
+</footer>
+
+<script>
+function showMessage(){
+    alert("Hello! Welcome to Muhammed Shamil's Portfolio.");
+}
+
+function calculateAge(){
+    let birthDate = new Date("2008-11-08");
+    let today = new Date();
+
+    let age = today.getFullYear() - birthDate.getFullYear();
+
+    if(
+        today.getMonth() < birthDate.getMonth() ||
+        (today.getMonth() === birthDate.getMonth() &&
+        today.getDate() < birthDate.getDate())
+    ){
+        age--;
+    }
+
+    document.getElementById("age").innerText = age;
+}
+
+calculateAge();
+</script>
+
+</body>
+</html>
